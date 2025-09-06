@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36327.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HelloFunction", "HelloFunction.csproj", "{CA17A429-0093-476A-9B41-B4B60220000A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CA17A429-0093-476A-9B41-B4B60220000A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CA17A429-0093-476A-9B41-B4B60220000A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CA17A429-0093-476A-9B41-B4B60220000A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CA17A429-0093-476A-9B41-B4B60220000A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A4A48421-D3FE-4770-A442-65FDA11E186B}
+	EndGlobalSection
+EndGlobal
